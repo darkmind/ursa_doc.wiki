@@ -8,6 +8,7 @@ For html building Sphinx http://www.sphinx-doc.org/en/1.4.8/ is used.
 
 
 In order to make changes edit documentation/blog_*.rst file using correct rst markdown. A new file has to be located in documentation e, have 'blog_' prefix and snake_case style name which will be the name of the page on blog.
+
 Add a new file to index.rst file.
 
 To build html files run 'make clean ; name html' they will be located in _build/html/documentation directory.
@@ -17,4 +18,4 @@ After that 1 hour token will be printed and files will be uploaded to blog.
 For the next runs token can be passed to blogger.pl via option -t to skip authorization part.
 Also a sinlge page can be updated with option -p <path to file>.
 
-There is a bug in Blogger API so a new page can't be created via API so if you add a new page - you need to create empty page with title: <name of file> beforehand on WI of Blogger.
+There is a bug in Blogger API so a new page can't be created via API so if you add a new page - you need to create empty page with title: \<name of file\> beforehand on WI of Blogger.
