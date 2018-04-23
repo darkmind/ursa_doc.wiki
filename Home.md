@@ -11,7 +11,7 @@ In order to make changes edit documentation/blog_*.rst file using correct rst ma
 
 Add a new file to index.rst file.
 
-To build html files run 'make clean ; name html' they will be located in _build/html/documentation directory.
+To build html files run 'make clean ; make html' they will be located in _build/html/documentation directory.
 
 To update pages on blog with new html files run './blogger.pl'. A new browser tab will be opened to process authorization. Then it will be redirected to http://localhost:8080 which likely will be unavailible but with "code=" parameter in address line. Copy code between "code=4/" and final "#" and paste it to console where blogger.pl is waiting 'Process authorization and paste code here'.
 After that 1 hour token will be printed and files will be uploaded to blog.
